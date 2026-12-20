@@ -1,0 +1,6 @@
+{
+  "name": "VoiceOfCustomer Multi-Agent Product Intelligence",
+  "description": "Platform intelijen produk multi-agen untuk mengubah ulasan pelanggan mentah menjadi analisis sentimen, peta masalah kritis, peluang diferensiasi, dan strategi peta jalan produk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
